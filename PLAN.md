@@ -7,7 +7,7 @@ Lista compartida: `[ ]` libre, `[~]` en curso, `[x]` terminada. Claude la marca 
 ## Personas
 
 - [ ] **H1. Los dos:** máquina lista según `REQUISITOS.md`.
-- [ ] **H2. Rol carros:** compañero invitado, GitHub Pages activado y `main` protegida (ver `README.md`).
+- [ ] **H2. Rol carros:** compañero invitado (hecho), GitHub Pages activado y `main` protegida (ver `README.md`).
 - [ ] **H3. Rol pistas:** inicio, fin, sentido y lado del vacío de Las Palmas. Bloquea P1.
 - [ ] **H4. Rol carros:** descargar y aprobar los modelos de `docs/carros/modelos.md`. Bloquea C6.
 

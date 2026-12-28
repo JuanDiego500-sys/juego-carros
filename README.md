@@ -21,11 +21,21 @@ cp roles/pistas.md CLAUDE.local.md && cp roles/pistas.settings.json .claude/sett
 
 ## Configurar GitHub (una vez, el dueño del repo)
 
-Con cuenta gratuita, los pasos 2 y 3 necesitan que el repo sea público.
+Desde el navegador, no desde la app. Con cuenta gratuita, el repo debe ser público. Los nombres pueden variar un poco según la versión de GitHub.
 
-1. Settings > Collaborators: invita al compañero.
-2. Settings > Pages > Source: GitHub Actions.
-3. Settings > Rules > Rulesets, regla para `main`: exigir pull request, 1 aprobación y la revisión automática `compila`; bloquear force push.
+**Colaborador:** repo > Settings > Collaborators > Add people. El invitado acepta desde su correo o sus notificaciones.
+
+**Pages:** repo > Settings > Pages (menú izquierdo) > Build and deployment > Source > GitHub Actions.
+
+**Regla de `main`:** repo > Settings > Rulesets (menú izquierdo, a veces dentro de Rules) > New ruleset > New branch ruleset. Luego:
+
+1. Ruleset name: `main`.
+2. Enforcement status: cambia Disabled por Active.
+3. Target branches > Add target > Include default branch.
+4. Marca «Require a pull request before merging» y pon 1 en las aprobaciones requeridas.
+5. Marca «Require status checks to pass», agrega un check, escribe `compila` y elígelo.
+6. Deja marcado «Block force pushes».
+7. Create.
 
 ## Revisión cruzada
 
@@ -35,7 +45,7 @@ Con cuenta gratuita, los pasos 2 y 3 necesitan que el repo sea público.
 
 ## Uso
 
-- Primer mensaje, solo rol carros: `Haz T0 de PLAN.md`.
+- Primer mensaje, solo rol carros: `Haz T0 de PLAN.md`. La URL del juego abre cuando el pull request de T0 se une a `main`.
 - Después, cada quien: `Haz C1 de PLAN.md` o `Haz P1 de PLAN.md`.
 - Si se cerró la sesión: `claude --continue`. Si no recupera el hilo, escribe `retoma`.
 - Usa `/clear` entre tareas: gasta menos tokens.
