@@ -7,7 +7,7 @@ Lista compartida: `[ ]` libre, `[~]` en curso, `[x]` terminada. Claude la marca 
 ## Personas
 
 - [ ] **H1. Los dos:** máquina lista según `REQUISITOS.md`.
-- [ ] **H2. Rol carros:** compañero invitado, GitHub Pages activado y `main` protegida (ver `README.md`).
+- [ ] **H2. Rol carros:** compañero invitado (hecho), GitHub Pages activado y `main` protegida (ver `README.md`).
 - [ ] **H3. Rol pistas:** inicio, fin, sentido y lado del vacío de Las Palmas. Bloquea P1.
 - [ ] **H4. Rol carros:** descargar y aprobar los modelos de `docs/carros/modelos.md`. Bloquea C6.
 
@@ -18,10 +18,12 @@ Lista compartida: `[ ]` libre, `[~]` en curso, `[x]` terminada. Claude la marca 
 
 ## Rol carros
 
-- [ ] **C1. Manejo.** Golf con cajas y cilindros, controles y física. Listo cuando acelera, frena, gira y se desliza con el freno de mano sin volcarse solo en plano.
-  Hace: especialista. Lee: `docs/arquitectura.md`, `docs/tecnico.md`, `docs/carros/fisica.md`, `docs/carros/datos.md`.
+- [ ] **C1. Manejo.** Golf con cajas y cilindros, teclado y física. Listo cuando acelera, frena, gira y se desliza con el freno de mano sin volcarse solo en plano.
+  Hace: especialista. Lee: `docs/arquitectura.md`, `docs/tecnico.md`, `docs/carros/fisica.md`, `docs/carros/controles.md`, `docs/carros/datos.md`.
 - [ ] **C2. Cámaras y velocímetro.** Listo cuando C alterna las dos vistas y la velocidad se lee en km/h.
   Hace: principal. Lee: `docs/arquitectura.md`, `docs/carros/camaras.md`.
+- [ ] **C7. Mando y celular** (va antes de C3). Listo cuando el Golf se maneja con mando de Xbox en PC y con controles táctiles en un celular.
+  Hace: principal. Lee: `docs/arquitectura.md`, `docs/carros/controles.md`.
 - [ ] **C3. Los otros cinco carros:** Corsa, Picanto, BMW, Audi y Mercedes, con formas sencillas. Listo cuando los seis se eligen y cada uno se siente distinto.
   Hace: principal. Lee: `docs/arquitectura.md`, `docs/carros/datos.md`.
 - [ ] **C4. Garaje.** Carro, motor, frenos, suspensión, rines y pintura. Listo cuando cada opción cambia lo que se ve o cómo se maneja.
@@ -46,7 +48,7 @@ Lista compartida: `[ ]` libre, `[~]` en curso, `[x]` terminada. Claude la marca 
 
 ## Al final, juntos
 
-- [ ] **F1. Prueba completa** en la URL y ajustes de manejo. Listo cuando los dos completan Las Palmas con los seis carros sin errores en la consola.
+- [ ] **F1. Prueba completa** en la URL y ajustes de manejo. Listo cuando los dos completan Las Palmas con los seis carros sin errores en la consola, en PC y en celular.
 - [ ] **F2. Ejecutable** con Electron. Listo cuando abre sin internet. Sistema operativo: PENDIENTE.
 
 ## Si falta tiempo
@@ -55,4 +57,4 @@ Se recorta en este orden: F2, C6, hundimiento de C5. El manejo (C1) no se recort
 
 ## Después de la primera versión
 
-Ford Raptor, Tambo Manizales y Tambo Pereira.
+Giroscopio, Ford Raptor, Tambo Manizales y Tambo Pereira.

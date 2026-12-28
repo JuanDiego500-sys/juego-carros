@@ -10,6 +10,7 @@
 | Interfaz (menús, HUD) | HTML y CSS, sin framework |
 | Publicación | GitHub Pages con GitHub Actions, en cada push a `main` |
 | Ejecutable | Electron, solo al final |
+| Plataformas | Navegador de PC y de celular en horizontal |
 | Guardado | `localStorage` |
 | Multijugador | No hay |
 

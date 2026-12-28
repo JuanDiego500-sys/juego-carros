@@ -13,5 +13,5 @@ Se miden por el cambio de velocidad del chasis entre dos pasos de física:
 - Cada golpe hunde los vértices de la carrocería a menos de 0,6 m del impacto, máximo 0,25 m. La forma de colisión no cambia.
 - Desde 30 de daño, el carro tira hacia el lado golpeado.
 - Desde 60, pierde 40 % de fuerza y sale humo.
-- En 100 el motor se apaga y aparece «Presiona R para reiniciar».
+- En 100 el motor se apaga y aparece el aviso para reiniciar.
 - Reiniciar deja el carro sin daño en la salida.

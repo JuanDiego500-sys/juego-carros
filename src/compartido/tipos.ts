@@ -35,6 +35,8 @@ export interface Sistemas {
 
 export interface Eventos {
   golpe: { entidad: Entidad; cambioMs: number; punto: Vector };
+  /** Lo emiten los controles o la pista; main.ts responde con reiniciar. */
+  pedirReinicio: null;
   reiniciar: { salida: Salida };
   meta: { tiempoS: number };
 }

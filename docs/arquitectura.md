@@ -7,7 +7,7 @@ Monolito modular con ECS propio y pequeño (`src/compartido/ecs.ts`). No agregue
 | Entidad | Un número. Un carro es una entidad |
 | Componente | Solo datos, sin funciones: motor, frenos, suspensión, daño |
 | Sistema | Función que recorre entidades y aplica una sola regla. Un sistema por archivo |
-| Evento | Aviso entre sistemas: `golpe`, `reiniciar`, `meta` |
+| Evento | Aviso entre sistemas: `golpe`, `pedirReinicio`, `reiniciar`, `meta` |
 
 ## Reglas
 
