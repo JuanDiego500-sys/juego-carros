@@ -1,0 +1,49 @@
+{
+  "model": "sonnet",
+  "env": {
+    "CLAUDE_CODE_USE_POWERSHELL_TOOL": "0"
+  },
+  "permissions": {
+    "defaultMode": "acceptEdits",
+    "allow": [
+      "Bash(npm run *)",
+      "Bash(npm ci)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git fetch)",
+      "Bash(git merge origin/main)",
+      "Bash(git push)",
+      "Bash(git push origin carros)",
+      "Bash(git push origin pistas)"
+    ],
+    "ask": [
+      "Edit(/src/compartido/**)",
+      "Edit(/src/main.ts)",
+      "Edit(/package.json)",
+      "Edit(/.github/**)",
+      "Edit(/REGLAS_COMUNES.md)",
+      "Edit(CLAUDE.md)",
+      "Bash(npm install *)",
+      "Bash(npm i *)",
+      "Bash(npm uninstall *)",
+      "Bash(rm *)",
+      "Bash(git rm *)",
+      "Edit(/docs/**)",
+      "Edit(/.claude/**)"
+    ],
+    "deny": [
+      "Read(.env)",
+      "Read(/node_modules/**)",
+      "Read(/dist/**)",
+      "Bash(git push --force*)",
+      "Bash(git push -f*)",
+      "Bash(git push * --force*)",
+      "Bash(git push * -f*)",
+      "Bash(git reset --hard*)",
+      "Bash(git push origin main*)",
+      "Bash(git push * HEAD:main*)",
+      "Bash(gh pr merge*)",
+      "Bash(gh pr review*)"
+    ]
+  }
+}

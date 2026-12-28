@@ -1,0 +1,5 @@
+{
+  "permissions": {
+    "ask": ["Edit(/src/pistas/**)", "Edit(/public/pistas/**)"]
+  }
+}
